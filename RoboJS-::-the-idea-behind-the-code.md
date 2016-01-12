@@ -1,4 +1,4 @@
-During my frontend developer life, I worked more than once on **multipage projects**, where frontend templates should have been integrated with backeng guys.Most of the time we worked together in the same team. We could speak eachother, and we always created some sort of dipendency in our applications.
+During my frontend developer life, I worked more than once on **multipage projects**, where frontend templates should have been integrated with backend guys. Most of the time we worked together in the same team. We could speak to eachother, and we always created some sort of dependency in our applications.
 
 Javascript structure was almost the same, one common file for all dependencies, one file dedicated to specific template dependencies and a file for each template.
 The structure looked like this
@@ -7,9 +7,9 @@ The structure looked like this
 - my-template-dependencies.js
 - my-template.js
 
-Page rendering was server-side, and "my-template" was substituted dinamically with the right template name.
+Page rendering was server-side, and "my-template" was substituted dynamically with the right template name.
 
-This sustitution created created a strong dependency between frontend and backend, but it was hidden bby the fact we coded in the same room.
+This situation created a strong dependency between frontend and backend, but it was hidden by the fact we coded in the same room.
 
 Every was fine, until while I worked with an external backend team.
 One must was..."we can't add logic on rendering process".
@@ -41,7 +41,7 @@ Wow, so I could use just one entry point script that, depending on how DOM was c
 
 2 things were important:
 - recognize which modules were in **DOM**,
-- dinamically load **scripts**.
+- dynamically load **scripts**.
 
 As far as the first point, I added an attribute `data-mediator` on each html element that would identify a module.
 > For instance a search module looked like this
@@ -129,7 +129,7 @@ var create=node=>Mediator=>{
 
 `create` function gets `DOM` node and the lazy loaded function from requested file.
 A new random `id` is created and assigned to a node's attribute. This attribute will be used to destroy the `mediator` Object.
-Mediator function is invoked and the node reference is passed to it. The `mediator` Object is added to the `cache`. `mediator` Object has two methods, `initialize` and `destroy`, both optional. inizialize is immediatly executed, while `destroy` will be invoked when the node will be removed from DOM.
+Mediator function is invoked and the node reference is passed to it. The `mediator` Object is added to the `cache`. `mediator` Object has two methods, `initialize` and `destroy`, both optional. initialize is immediately executed, while `destroy` will be invoked when the node will be removed from DOM.
 
 `findMediators` function is modified too. You chain a `then` and when the Promise is resolved, create function is invoked.
 
