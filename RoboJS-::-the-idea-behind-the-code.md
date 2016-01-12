@@ -1,4 +1,5 @@
-During my frontend developer life, I worked more than once on multipage projects, where frontend templates should have been integrated with backeng guys.Most of the time we worked together in the same team. We could speak eachother, and we always created some sort of dipendency in our applications.
+During my frontend developer life, I worked more than once on **multipage projects**, where frontend templates should have been integrated with backeng guys.Most of the time we worked together in the same team. We could speak eachother, and we always created some sort of dipendency in our applications.
+
 Javascript structure was almost the same, one common file for all dependencies, one file dedicated to specific template dependencies and a file for each template.
 The structure looked like this
 
