@@ -11,7 +11,7 @@ Page rendering was server-side, and "my-template" was substituted dynamically wi
 
 This situation created a strong dependency between frontend and backend, but it was hidden by the fact we coded in the same room.
 
-Every was fine, until while I worked with an external backend team.
+Everything was fine, until while I worked with an external backend team.
 One must was..."we can't add logic on rendering process".
 It meant their system could write `<script>` tags in a static way.
 
